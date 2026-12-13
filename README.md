@@ -2,6 +2,14 @@
 
 A notes app with a searchable sidebar.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Create, edit and delete notes
